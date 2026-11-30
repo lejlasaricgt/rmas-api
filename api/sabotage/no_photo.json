@@ -4,7 +4,7 @@
     "name": "Amina Bajrektarević",
     "index": "IB101",
     "year": 2,
-    "photoUrl": "https://raw.githubusercontent.com/KORISNIK/rmas-api/main/api/img/amina.png"
+    "photoUrl": "https://raw.githubusercontent.com/lejlasaricgt/rmas-api/main/api/img/amina.png"
   },
   {
     "id": 2,
@@ -17,6 +17,6 @@
     "name": "Faris Ćosić",
     "index": "IB103",
     "year": 2,
-    "photoUrl": "https://raw.githubusercontent.com/KORISNIK/rmas-api/main/api/img/faris.png"
+    "photoUrl": "https://raw.githubusercontent.com/lejlasaricgt/rmas-api/main/api/img/faris.png"
   }
 ]
